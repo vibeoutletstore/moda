@@ -1,0 +1,453 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<link rel="icon" type="image/jpeg" href="https://i.postimg.cc/nV0pz9Dk/Whats-App-Image-2026-04-30-at-20-13-29.jpg" />
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Vibe Outlet Store — Fornecedor de Roupas | 25 de Março, SP</title>
+<meta name="description" content="Vibe Outlet Store — Fornecedor de roupas no atacado em São Paulo. Rua 25 de Março, 938 - Box 19, Miami Shopping. Enviamos para todo o Brasil via Correios e excursões." />
+<meta property="og:title" content="Vibe Outlet Store — Fornecedor de Roupas no Atacado" />
+<meta property="og:description" content="Rua 25 de Março, 938 - Box 19, Miami Shopping. Enviamos para todo o Brasil." />
+<meta property="og:image" content="https://i.postimg.cc/nV0pz9Dk/Whats-App-Image-2026-04-30-at-20-13-29.jpg" />
+<meta property="og:type" content="website" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0b0b0d;
+    --bg-2:#141318;
+    --surface:#1b1a21;
+    --gold:#d4af37;
+    --gold-2:#f1d275;
+    --cream:#f7efe3;
+    --text:#efeae0;
+    --muted:#a9a39a;
+    --wa:#25D366;
+    --wa-dark:#128C7E;
+    --radius:18px;
+    --shadow:0 20px 60px -20px rgba(0,0,0,.6), 0 8px 24px -12px rgba(212,175,55,.18);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',system-ui,sans-serif;
+    background:radial-gradient(1200px 600px at 80% -10%,rgba(212,175,55,.12),transparent 60%),
+               radial-gradient(900px 500px at -10% 30%,rgba(212,175,55,.08),transparent 60%),
+               var(--bg);
+    color:var(--text);
+    line-height:1.55;
+    overflow-x:hidden;
+  }
+  img{max-width:100%;display:block}
+  a{color:inherit;text-decoration:none}
+  .container{max-width:1180px;margin:0 auto;padding:0 22px}
+  h1,h2,h3{font-family:'Playfair Display',serif;letter-spacing:-.01em;line-height:1.1}
+
+  /* Header */
+  header{
+    position:sticky;top:0;z-index:50;
+    backdrop-filter:blur(14px);
+    background:rgba(11,11,13,.75);
+    border-bottom:1px solid rgba(212,175,55,.15);
+  }
+  .nav{display:flex;align-items:center;justify-content:space-between;padding:14px 0}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand img{width:46px;height:46px;border-radius:50%;object-fit:cover;border:2px solid var(--gold)}
+  .brand b{font-family:'Playfair Display',serif;font-size:1.15rem;letter-spacing:.5px}
+  .brand span{display:block;font-size:.72rem;color:var(--muted);letter-spacing:2px;text-transform:uppercase}
+
+  .btn-wa{
+    display:inline-flex;align-items:center;gap:10px;
+    background:linear-gradient(135deg,var(--wa) 0%,var(--wa-dark) 100%);
+    color:#fff;font-weight:600;
+    padding:12px 22px;border-radius:999px;
+    box-shadow:0 10px 24px -8px rgba(37,211,102,.55);
+    transition:transform .2s ease, box-shadow .2s ease;
+    border:none;cursor:pointer;font-size:.95rem;
+  }
+  .btn-wa:hover{transform:translateY(-2px);box-shadow:0 16px 32px -10px rgba(37,211,102,.7)}
+  .btn-wa svg{width:20px;height:20px;fill:#fff}
+
+  .btn-gold{
+    display:inline-flex;align-items:center;gap:10px;
+    background:linear-gradient(135deg,var(--gold) 0%,var(--gold-2) 100%);
+    color:#1a1612;font-weight:700;
+    padding:14px 26px;border-radius:999px;
+    box-shadow:0 12px 28px -10px rgba(212,175,55,.55);
+    transition:transform .2s, box-shadow .2s;border:none;cursor:pointer;
+  }
+  .btn-gold:hover{transform:translateY(-2px)}
+
+  /* Hero */
+  .hero{padding:80px 0 60px;position:relative;overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:60px;align-items:center}
+  .eyebrow{
+    display:inline-block;padding:6px 14px;border:1px solid rgba(212,175,55,.4);
+    border-radius:999px;color:var(--gold-2);font-size:.78rem;letter-spacing:3px;
+    text-transform:uppercase;margin-bottom:22px;background:rgba(212,175,55,.06);
+  }
+  .hero h1{font-size:clamp(2.4rem,5vw,4.2rem);font-weight:900}
+  .hero h1 em{font-style:normal;background:linear-gradient(135deg,var(--gold-2),var(--gold));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .hero p.lead{font-size:1.15rem;color:var(--muted);margin:22px 0 32px;max-width:540px}
+  .hero-cta{display:flex;gap:14px;flex-wrap:wrap;align-items:center}
+  .hero-trust{display:flex;gap:24px;margin-top:36px;flex-wrap:wrap}
+  .hero-trust div{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:.9rem}
+  .hero-trust b{color:var(--cream)}
+  .hero-img-wrap{position:relative}
+  .hero-img-wrap::before{
+    content:'';position:absolute;inset:-30px;border-radius:50%;
+    background:radial-gradient(circle,rgba(212,175,55,.25),transparent 65%);
+    filter:blur(30px);z-index:0;
+  }
+  .hero-logo{
+    position:relative;z-index:1;width:100%;max-width:460px;margin:0 auto;
+    border-radius:50%;border:6px solid rgba(212,175,55,.3);
+    box-shadow:var(--shadow);
+    aspect-ratio:1/1;object-fit:cover;
+  }
+
+  /* Sections */
+  section{padding:80px 0}
+  .section-title{text-align:center;margin-bottom:50px}
+  .section-title .eyebrow{margin-bottom:14px}
+  .section-title h2{font-size:clamp(2rem,4vw,3rem)}
+  .section-title p{color:var(--muted);margin-top:14px;max-width:620px;margin-left:auto;margin-right:auto}
+
+  /* Benefícios */
+  .benefits{background:linear-gradient(180deg,transparent,rgba(212,175,55,.04),transparent)}
+  .benefits-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+  .benefit{
+    background:var(--surface);border:1px solid rgba(212,175,55,.12);
+    border-radius:var(--radius);padding:34px 28px;text-align:center;
+    transition:transform .3s, border-color .3s;
+  }
+  .benefit:hover{transform:translateY(-6px);border-color:rgba(212,175,55,.4)}
+  .benefit .ico{
+    width:64px;height:64px;border-radius:50%;
+    display:flex;align-items:center;justify-content:center;margin:0 auto 18px;
+    background:linear-gradient(135deg,rgba(212,175,55,.18),rgba(212,175,55,.05));
+    border:1px solid rgba(212,175,55,.3);
+  }
+  .benefit .ico svg{width:30px;height:30px;stroke:var(--gold-2);fill:none;stroke-width:1.8}
+  .benefit h3{font-size:1.25rem;margin-bottom:8px}
+  .benefit p{color:var(--muted);font-size:.95rem}
+
+  /* Galeria */
+  .gallery-grid{
+    display:grid;grid-template-columns:repeat(4,1fr);gap:18px;
+  }
+  .gallery-grid a{
+    display:block;border-radius:14px;overflow:hidden;position:relative;
+    aspect-ratio:3/4;background:var(--surface);
+    box-shadow:var(--shadow);transition:transform .35s ease;
+  }
+  .gallery-grid a:hover{transform:translateY(-4px) scale(1.02)}
+  .gallery-grid img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+  .gallery-grid a:hover img{transform:scale(1.08)}
+  .gallery-grid a::after{
+    content:'';position:absolute;inset:auto 0 0 0;height:40%;
+    background:linear-gradient(to top,rgba(0,0,0,.55),transparent);pointer-events:none;
+  }
+  .gallery-cta{text-align:center;margin-top:40px}
+
+  /* Envio */
+  .shipping{background:linear-gradient(180deg,var(--bg-2),var(--bg))}
+  .shipping-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+  .ship-card{
+    background:var(--surface);border:1px solid rgba(212,175,55,.15);
+    border-radius:var(--radius);padding:36px;
+  }
+  .ship-card h3{font-size:1.5rem;color:var(--gold-2);margin-bottom:10px;display:flex;align-items:center;gap:12px}
+  .ship-card p{color:var(--muted)}
+  .ship-card .badge{
+    display:inline-block;background:rgba(212,175,55,.12);color:var(--gold-2);
+    font-size:.75rem;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;
+    padding:4px 10px;border-radius:999px;margin-bottom:16px;
+  }
+
+  /* Instagram */
+  .insta-wrap{display:flex;justify-content:center}
+  .insta-btn{
+    display:inline-flex;align-items:center;justify-content:center;
+    width:96px;height:96px;border-radius:28px;
+    background:linear-gradient(135deg,#feda75 0%,#fa7e1e 25%,#d62976 50%,#962fbf 75%,#4f5bd5 100%);
+    box-shadow:0 18px 40px -14px rgba(214,41,118,.55), 0 8px 24px -10px rgba(212,175,55,.3);
+    transition:transform .25s ease, box-shadow .25s ease;
+  }
+  .insta-btn:hover{transform:translateY(-4px) scale(1.04);box-shadow:0 24px 50px -14px rgba(214,41,118,.75)}
+  .insta-btn svg{width:48px;height:48px;fill:#fff}
+
+  /* Localização */
+  .location{background:linear-gradient(180deg,transparent,rgba(212,175,55,.04))}
+  .location-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:stretch}
+  .map-card{
+    border-radius:var(--radius);overflow:hidden;border:1px solid rgba(212,175,55,.18);
+    min-height:380px;box-shadow:var(--shadow);
+  }
+  .map-card iframe{width:100%;height:100%;min-height:380px;border:0;filter:grayscale(.3) contrast(1.05)}
+  .addr{
+    background:var(--surface);border:1px solid rgba(212,175,55,.15);
+    border-radius:var(--radius);padding:40px;display:flex;flex-direction:column;justify-content:center;
+  }
+  .addr h3{font-size:1.8rem;margin-bottom:18px}
+  .addr-line{display:flex;gap:14px;margin-bottom:16px;color:var(--muted)}
+  .addr-line svg{width:22px;height:22px;stroke:var(--gold-2);flex-shrink:0;margin-top:2px}
+  .addr-line b{color:var(--cream);display:block;font-weight:600}
+
+  /* CTA final */
+  .final-cta{
+    background:linear-gradient(135deg,rgba(212,175,55,.12),rgba(212,175,55,.04));
+    border-top:1px solid rgba(212,175,55,.2);
+    border-bottom:1px solid rgba(212,175,55,.2);
+    text-align:center;padding:90px 22px;
+  }
+  .final-cta h2{font-size:clamp(2rem,4.5vw,3.4rem);max-width:780px;margin:0 auto 18px}
+  .final-cta p{color:var(--muted);max-width:560px;margin:0 auto 32px;font-size:1.1rem}
+
+  /* Footer */
+  footer{padding:40px 22px;text-align:center;color:var(--muted);font-size:.88rem}
+  footer .brand{justify-content:center;margin-bottom:14px}
+
+  /* WhatsApp flutuante */
+  .float-wa{
+    position:fixed;right:22px;bottom:22px;z-index:100;
+    width:62px;height:62px;border-radius:50%;
+    background:linear-gradient(135deg,var(--wa),var(--wa-dark));
+    display:flex;align-items:center;justify-content:center;
+    box-shadow:0 12px 30px -8px rgba(37,211,102,.7);
+    animation:pulse 2.4s infinite;
+  }
+  .float-wa svg{width:32px;height:32px;fill:#fff}
+  @keyframes pulse{
+    0%{box-shadow:0 0 0 0 rgba(37,211,102,.55)}
+    70%{box-shadow:0 0 0 22px rgba(37,211,102,0)}
+    100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}
+  }
+
+  /* Responsivo */
+  @media (max-width:900px){
+    .hero{padding:50px 0 30px}
+    .hero-grid{grid-template-columns:1fr;gap:40px;text-align:center}
+    .hero-img-wrap{order:-1}
+    .hero-logo{max-width:280px}
+    .hero-cta{justify-content:center}
+    .hero-trust{justify-content:center}
+    .benefits-grid{grid-template-columns:1fr;gap:18px}
+    .gallery-grid{grid-template-columns:repeat(2,1fr)}
+    .shipping-grid,.location-grid{grid-template-columns:1fr}
+    section{padding:60px 0}
+    .nav .btn-wa span{display:none}
+    .nav .btn-wa{padding:10px 14px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="container nav">
+    <div class="brand">
+      <img src="https://i.postimg.cc/nV0pz9Dk/Whats-App-Image-2026-04-30-at-20-13-29.jpg" alt="Vibe Outlet Store" />
+      <div>
+        <b>Vibe Outlet Store</b>
+        <span>Atacado · 25 de Março</span>
+      </div>
+    </div>
+    <a class="btn-wa" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+      <span>Entrar no grupo</span>
+    </a>
+  </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">Fornecedor Oficial · Atacado</span>
+      <h1>Roupas que <em>vendem sozinhas</em>, direto da 25 de Março.</h1>
+      <p class="lead">A <b>Vibe Outlet Store</b> é o seu fornecedor <b>direto</b> de moda masculina e feminina: <b>moletons, tênis, conjuntos</b> e muito mais — de <b>marcas famosas</b> com os <b>melhores preços da região</b>.</p>
+      <div class="hero-cta">
+        <a class="btn-wa" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607z"/></svg>
+          Entrar no grupo do WhatsApp
+        </a>
+        <a class="btn-gold" href="#produtos">Ver produtos</a>
+      </div>
+      <div class="hero-trust">
+        <div>✦ <b>Envio</b> p/ todo Brasil</div>
+        <div>✦ <b>Correios</b> &amp; Excursões</div>
+        <div>✦ <b>Atacado</b> a partir do 1º kit</div>
+      </div>
+    </div>
+    <div class="hero-img-wrap">
+      <img class="hero-logo" src="https://i.postimg.cc/nV0pz9Dk/Whats-App-Image-2026-04-30-at-20-13-29.jpg" alt="Logo Vibe Outlet Store" />
+    </div>
+  </div>
+</section>
+
+<!-- BENEFÍCIOS -->
+<section class="benefits">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Por que comprar conosco</span>
+      <h2>Tudo o que uma revendedora precisa</h2>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7h13l5 5v5h-2a2 2 0 11-4 0H9a2 2 0 11-4 0H3V7z"/><circle cx="7" cy="17" r="2"/><circle cx="17" cy="17" r="2"/></svg></div>
+        <h3>Envio p/ todo Brasil</h3>
+        <p>Despachamos diariamente pelos <b>Correios</b> com embalagem reforçada e código de rastreio.</p>
+      </div>
+      <div class="benefit">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M4 17V7a2 2 0 012-2h12a2 2 0 012 2v10M2 17h20v3H2z"/><circle cx="8" cy="20" r="1"/><circle cx="16" cy="20" r="1"/></svg></div>
+        <h3>Atende excursões</h3>
+        <p>Atendimento especial para <b>excursões e sacoleiras</b> — agende sua visita e garanta condições exclusivas.</p>
+      </div>
+      <div class="benefit">
+        <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 2l2.39 7.36H22l-6.18 4.49L18.21 21 12 16.27 5.79 21l2.39-7.15L2 9.36h7.61z"/></svg></div>
+        <h3>Curadoria de tendência</h3>
+        <p>Coleções novas toda semana. Peças que <b>giram rápido</b> e elevam o ticket médio da sua loja.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUTOS -->
+<section id="produtos">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Coleção Atual</span>
+      <h2>Alguns dos nossos produtos</h2>
+      <p>Conjuntos e peças statement com caimento perfeito. Toque para entrar no nosso grupo do WhatsApp.</p>
+    </div>
+    <div class="gallery-grid">
+      <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener"><img src="https://i.postimg.cc/W195qjn0/Whats-App-Image-2026-05-09-at-09-19-00.jpg" alt="Produto Vibe 1" loading="lazy"/></a>
+      <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener"><img src="https://i.postimg.cc/zfV0nMt2/Whats-App-Image-2026-05-09-at-09-20-30.jpg" alt="Produto Vibe 2" loading="lazy"/></a>
+      <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener"><img src="https://i.postimg.cc/0Nbcp3WV/Whats-App-Image-2026-05-09-at-09-20-30-(1).jpg" alt="Produto Vibe 3" loading="lazy"/></a>
+      <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener"><img src="https://i.postimg.cc/qvm160LK/Whats-App-Image-2026-05-09-at-09-24-49.jpg" alt="Produto Vibe 4" loading="lazy"/></a>
+      <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener"><img src="https://i.postimg.cc/wjWwRHV7/Whats-App-Image-2026-05-09-at-09-24-49-(1).jpg" alt="Produto Vibe 5" loading="lazy"/></a>
+      <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener"><img src="https://i.postimg.cc/FHPTkmZH/Whats-App-Image-2026-05-09-at-09-24-50.jpg" alt="Produto Vibe 6" loading="lazy"/></a>
+      <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener"><img src="https://i.postimg.cc/bw6mS8TZ/Whats-App-Image-2026-05-09-at-09-29-45.jpg" alt="Produto Vibe 7" loading="lazy"/></a>
+      <a href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener"><img src="https://i.postimg.cc/pL0s5xZr/Whats-App-Image-2026-05-09-at-09-29-45-(1).jpg" alt="Produto Vibe 8" loading="lazy"/></a>
+    </div>
+    <div class="gallery-cta">
+      <a class="btn-wa" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+        Participar do nosso grupo do WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ENVIO -->
+<section class="shipping">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Logística</span>
+      <h2>Enviamos para todo o Brasil</h2>
+    </div>
+    <div class="shipping-grid">
+      <div class="ship-card">
+        <span class="badge">Correios</span>
+        <h3>📦 Sua encomenda em qualquer cidade</h3>
+        <p>Despacho diário pelos Correios com <b>código de rastreio</b>, embalagem segura e prazos ágeis. Compre de onde estiver — entregamos do Oiapoque ao Chuí.</p>
+      </div>
+      <div class="ship-card">
+        <span class="badge">Excursões</span>
+        <h3>🚌 Atendimento para excursões</h3>
+        <p>Sua excursão tem horário marcado, mimo de boas-vindas e <b>condições especiais por volume</b>. Chame no WhatsApp para reservar a sua data.</p>
+      </div>
+    </div>
+    <div style="text-align:center;margin-top:36px">
+      <a class="btn-wa" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+Entrar no grupo do WhatsApp
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- INSTAGRAM -->
+<section>
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">@vibeoutletstore1_</span>
+      <h2>Veja a loja por dentro</h2>
+      <p>Acompanhe os lançamentos e bastidores no nosso Instagram.</p>
+    </div>
+    <div class="insta-wrap">
+      <a class="insta-btn" href="https://www.instagram.com/vibeoutletstore1_/" target="_blank" rel="noopener" aria-label="Instagram Vibe Outlet Store">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M12 2.2c3.2 0 3.584.012 4.85.07 1.17.054 1.805.249 2.227.413.56.218.96.478 1.382.9.422.422.682.822.9 1.382.164.422.36 1.057.413 2.227.058 1.266.07 1.65.07 4.85s-.012 3.584-.07 4.85c-.054 1.17-.249 1.805-.413 2.227a3.72 3.72 0 01-.9 1.382 3.72 3.72 0 01-1.382.9c-.422.164-1.057.36-2.227.413-1.266.058-1.65.07-4.85.07s-3.584-.012-4.85-.07c-1.17-.054-1.805-.249-2.227-.413a3.72 3.72 0 01-1.382-.9 3.72 3.72 0 01-.9-1.382c-.164-.422-.36-1.057-.413-2.227C2.212 15.584 2.2 15.2 2.2 12s.012-3.584.07-4.85c.054-1.17.249-1.805.413-2.227.218-.56.478-.96.9-1.382.422-.422.822-.682 1.382-.9.422-.164 1.057-.36 2.227-.413C8.416 2.212 8.8 2.2 12 2.2zm0 5.8a4 4 0 100 8 4 4 0 000-8zm0 6.6a2.6 2.6 0 110-5.2 2.6 2.6 0 010 5.2zm5.2-6.76a.93.93 0 11-1.86 0 .93.93 0 011.86 0z"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- LOCALIZAÇÃO -->
+<section class="location">
+  <div class="container">
+    <div class="section-title">
+      <span class="eyebrow">Visite a loja</span>
+      <h2>No coração da 25 de Março</h2>
+    </div>
+    <div class="location-grid">
+      <div class="addr">
+        <h3>Vibe Outlet Store</h3>
+        <div class="addr-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div><b>Rua 25 de Março, 938 — Box 19</b>Miami Shopping · São Paulo / SP</div>
+        </div>
+        <div class="addr-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div><b>Seg a Sáb</b>Horário comercial</div>
+        </div>
+        <div class="addr-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.13.96.37 1.9.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0122 16.92z"/></svg>
+          <div><b>Atendimento WhatsApp</b>Tire dúvidas, peça catálogo e fotos</div>
+        </div>
+        <div style="margin-top:10px">
+          <a class="btn-wa" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener">
+            <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+Entrar no grupo do WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="map-card">
+        <iframe src="https://www.google.com/maps?q=Rua+25+de+Mar%C3%A7o+938+S%C3%A3o+Paulo&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Localização Vibe Outlet Store"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="final-cta">
+  <span class="eyebrow">Pronta para lucrar mais?</span>
+  <h2>Receba agora o catálogo da Vibe no seu WhatsApp</h2>
+  <p>Atendimento humano, peças que vendem sozinhas e envio para todo o Brasil. É só clicar.</p>
+  <a class="btn-wa" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener" style="font-size:1.05rem;padding:16px 30px">
+    <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+Participar do grupo do WhatsApp
+  </a>
+</section>
+
+</main>
+
+<footer>
+  <div class="brand">
+    <img src="https://i.postimg.cc/nV0pz9Dk/Whats-App-Image-2026-04-30-at-20-13-29.jpg" alt="Vibe Outlet Store" />
+    <div><b>Vibe Outlet Store</b><span>Rua 25 de Março, 938 · Box 19 · Miami Shopping</span></div>
+  </div>
+  © <script>document.write(new Date().getFullYear())</script> Vibe Outlet Store. Todos os direitos reservados.
+</footer>
+
+<a class="float-wa" href="https://urjzikyckegvjzuskahg.supabase.co/functions/v1/link-preview/tarc61" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.824 11.824 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.86 9.86 0 001.51 5.26l-.999 3.648 3.978-1.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+</a>
+
+</body>
+</html>
